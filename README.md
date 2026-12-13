@@ -1,10 +1,14 @@
 # QP-04 • Physical scaling candidates
 
+[Quantum lab](https://github.com/alvarovillalbaa/quantum) · [Study results](https://github.com/alvarovillalbaa/quantum/blob/main/docs/synthesis/findings.md)
+
+The coordinator fits these formulas to [adaptive-control](https://github.com/alvarovillalbaa/adaptive-quantum-control) outcomes across [noise regimes](https://github.com/alvarovillalbaa/photonic-noise).
+
 **Hypothesis.** A dimensionless approximation to polarization tracking can
 predict the gain over an uncorrected link on unseen persistence regimes more
 accurately than a constant estimated from the training trajectories.
 
-`laws.run(cases, results)` consumes [QP-03](../adaptive-quantum-control/README.md)
+`laws.run(cases, results)` consumes [QP-03](https://github.com/alvarovillalbaa/adaptive-quantum-control)
 development scores. The target is `sin² θ − residual error` per case. Negative
 observations remain in the data. The predictors use the nominal persistence
 ρ, pilot fraction, detection efficiency η and rotation angle θ in radians.
